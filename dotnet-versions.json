@@ -319,6 +319,10 @@
     {
       "Timestamp": "2026-12-13T00:31:13Z",
       "DotNetVersion": "11.0.0"
+    },
+    {
+      "Timestamp": "2026-12-20T00:22:52Z",
+      "DotNetVersion": "11.0.1"
     }
   ]
 }
